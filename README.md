@@ -1,16 +1,37 @@
-# registro_ponto_flutter
+# 🕒 Registro de Ponto - Flutter
 
-A new Flutter project.
+Aplicativo móvel desenvolvido em **Flutter** para controle de ponto eletrônico. Permite o registro de **entradas e saídas** de colaboradores de forma simples, rápida e intuitiva, com **armazenamento local (SQLite)** e funcionamento **offline**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+- Registro de **entrada** e **saída** com data e hora automáticas  
+- Armazenamento local usando **SQLite**  
+- Exibição de **histórico de registros**  
+- Interface **responsiva e intuitiva**  
+- Compatível com **Android e iOS**  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tecnologias Utilizadas
+
+- **Flutter** (Dart)  
+- **SQLite**  
+- **Provider** (ou outro gerenciador de estado, se aplicável)  
+- **Material Design**
+
+---
+
+## 📱 Instalação
+
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/AlyssonLuigi/app_registro_de_ponto.git
+
+2.   ```bash
+      cd registro-ponto-flutter
+3.   ```bash
+      flutter pub get
+4.   ```bash
+     flutter run
